@@ -1,0 +1,2 @@
+cd ~/ps4linux
+cat linux-1024mb.elf > /dev/tcp/192.168.8.16/9090 && echo SENT
